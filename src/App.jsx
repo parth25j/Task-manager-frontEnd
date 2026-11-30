@@ -11,7 +11,9 @@ import TaskCreation from "./components/TaskCreation";
 import ListTasks from "./components/ListTasks";
 import { getUserNotes } from "./services/getNotes";
 
-const BASEURL = "https://jsonplaceholder.typicode.com/todos?_limit=20";
+const BASEURL =
+  import.meta.env.VITE_BASE_URL ??
+  "https://jsonplaceholder.typicode.com/todos?_limit=20";
 
 const App = () => {
   const [userTodos, setUserTodos] = useState([]);
